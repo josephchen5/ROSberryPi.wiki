@@ -13,3 +13,8 @@ Welcome to the ROSberryPi wiki!
 `git remote add origin https://github.com/josephchen5/ROSberryPi.git`
 
 `git push -u origin master`
+
+http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi
+
+影像檔
+https://downloads.ubiquityrobotics.com/pi.html
