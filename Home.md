@@ -1,10 +1,15 @@
 Welcome to the ROSberryPi wiki!
-`echo "# ROSberryPi" >> README.md
+### 從GitHub開始一個新的repository作法
+* 在ROSberryPi資料夾裡執行下列指令
 
-git init
+`echo "# ROSberryPi" >> README.md`
 
-git add README.md
+`git init`
 
-git commit -m "first commit"
-git remote add origin https://github.com/josephchen5/ROSberryPi.git
-git push -u origin master`
+`git add README.md`
+
+`git commit -m "first commit"`
+
+`git remote add origin https://github.com/josephchen5/ROSberryPi.git`
+
+`git push -u origin master`
