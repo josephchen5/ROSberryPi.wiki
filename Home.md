@@ -28,3 +28,26 @@ In Linux, you can use a tool called dd (Disk Dump); the following command helps 
 * `sudo apt-get install pv`
 The pv tool can help you monitor the progress of this operation:
 * `dd bs=4M if=image_name.img | pv | sudo dd of=/dev/sdb`
+## pi3 安裝 ubuntu 16.04：
+* 影像檔 https://ubuntu-mate.org/raspberry-pi/
+## 出現 Software Updater not enough free disk space on disk /boot問題
+* 解決方法 參考 https://www.youtube.com/watch?v=oYAnmjT8P-E
+![1](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.32.28.png)
+![2](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.40.45.png)
+![3](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.41.11.png)
+![4](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.43.20.png)
+![5](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.43.29.png)
+![6](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.43.39.png)
+![7](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.43.48.png)
+![8](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.45.36.png)
+![9](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.45.42.png)
+![10](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.47.10.png)
+![11](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.47.21.png)
+![12](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.47.24.png)
+![13](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.47.43.png)
+![14](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.49.58.png)
+![15](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.50.06.png)
+![16](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.50.53.png)
+
+
+
