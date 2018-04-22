@@ -30,6 +30,8 @@ The pv tool can help you monitor the progress of this operation:
 * `dd bs=4M if=image_name.img | pv | sudo dd of=/dev/sdb`
 ## pi3 安裝 ubuntu 16.04：
 * 影像檔 https://ubuntu-mate.org/raspberry-pi/
+* 硬體設定 `sudo raspi-config`
+* 使用相機 `raspistill -o image.jpg`
 ## 出現 Software Updater not enough free disk space on disk /boot問題
 * 解決方法 參考 https://www.youtube.com/watch?v=oYAnmjT8P-E
 ![1](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.32.28.png)
@@ -52,6 +54,5 @@ The pv tool can help you monitor the progress of this operation:
 ![18](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.51.19.png)
 ![19](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.51.45.png)
 ![20](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.53.22.png)
-
 
 
