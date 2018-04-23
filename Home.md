@@ -28,6 +28,12 @@ In Linux, you can use a tool called dd (Disk Dump); the following command helps 
 * `sudo apt-get install pv`
 The pv tool can help you monitor the progress of this operation:
 * `dd bs=4M if=image_name.img | pv | sudo dd of=/dev/sdb`
+## image_backup_commands：
+[參考](https://github.com/Hypha-ROS/hypharos_racecar/blob/ver.1-release/document/commands/image_backup_commands)
+* `sudo fdisk -l /dev/sdb`
+* `sudo dd if=/dev/sdb bs=512 count=29624319 of=~/HyphaROS_xu4_kinetic_20170601-2.img`
+* `sudo dd if=/dev/sdb bs=512 count=29624319 | gzip > ~/HyphaROS_xu4_kinetic_20170601-2.img.gz`
+
 ## pi3 安裝 ubuntu 16.04：
 * 影像檔 https://ubuntu-mate.org/raspberry-pi/
 * 硬體設定 `sudo raspi-config`
@@ -54,5 +60,3 @@ The pv tool can help you monitor the progress of this operation:
 ![18](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.51.19.png)
 ![19](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.51.45.png)
 ![20](https://github.com/josephchen5/ROSberryPi/blob/master/images/螢幕快照%202018-04-21%20下午9.53.22.png)
-
-
