@@ -32,7 +32,7 @@ The pv tool can help you monitor the progress of this operation:
 [參考](https://github.com/Hypha-ROS/hypharos_racecar/blob/ver.1-release/document/commands/image_backup_commands)
 * `sudo fdisk -l /dev/sdb`
 * `sudo dd if=/dev/sdb bs=512 count=29624319 of=~/HyphaROS_xu4_kinetic_20170601-2.img`
-* `sudo dd if=/dev/sdb bs=512 count=29624319 | gzip > ~/HyphaROS_xu4_kinetic_20170601-2.img.gz`
+* `sudo dd if=/dev/sdb bs=512 count=29624319 | gzip > ~/pi3_ROS_kinetic_20180425.img.gz`
 
 ## pi3 安裝 ubuntu 16.04：
 * 影像檔 https://ubuntu-mate.org/raspberry-pi/
