@@ -14,6 +14,9 @@ Welcome to the ROSberryPi wiki!
 
 `git push -u origin master`
 
+* `git config --global user.name "XXXXXX"`
+* `git config --global user.email "XXXX@XXXX"`
+
 http://wiki.ros.org/ROSberryPi/Installing%20ROS%20Kinetic%20on%20the%20Raspberry%20Pi
 
 影像檔
